@@ -1,0 +1,16 @@
+**/bin/
+**/obj/
+**/publish-final/
+dotnet-home/
+build-temp/
+nuget-http-cache/
+nuget-scratch/
+runtime-cache/
+*.obj
+*.res
+*.lib
+*.exp
+*.pdb
+AERO-Beta-0.2-portable.exe
+*.zip
+self-test*.txt
